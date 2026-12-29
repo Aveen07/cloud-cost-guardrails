@@ -1,0 +1,8 @@
+[
+  {"id": "vm-web-01", "type": "instance", "monthly_cost": 310.0, "cpu_p95": 3.4,
+   "tags": {"owner": "web", "env": "prod"}},
+  {"id": "disk-orphan-7", "type": "volume", "monthly_cost": 62.25, "attached": false,
+   "tags": {"owner": "web", "env": "dev"}},
+  {"id": "vm-api-02", "type": "instance", "monthly_cost": 150.0, "cpu_p95": 71.0,
+   "tags": {"owner": "api", "env": "prod"}}
+]

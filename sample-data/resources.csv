@@ -1,0 +1,7 @@
+id,type,monthly_cost,cpu_p95,attached,tags
+i-0a1b2c,instance,240.00,2.1,,owner=payments;env=prod
+i-0d3e4f,instance,480.00,12.5,,owner=search;env=prod
+i-0g5h6i,instance,120.00,68.0,,owner=api;env=prod
+vol-0111,volume,45.50,,false,owner=api;env=dev
+vol-0222,volume,30.00,,true,owner=api;env=prod
+i-0j7k8l,instance,90.00,55.0,,
